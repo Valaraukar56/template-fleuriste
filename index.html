@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flora & Co — Fleuriste Artisanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#" class="nav__logo">Flora <span>&</span> Co</a>
+    <ul class="nav__links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#creations">Créations</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact" class="nav__cta">Prendre contact</a></li>
+    </ul>
+    <button class="nav__burger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO — split-screen asymétrique -->
+  <section class="hero">
+    <div class="hero__content">
+      <p class="hero__tag">Fleuriste artisanal · Lyon 2e</p>
+      <h1 class="hero__title">
+        L'art du<br />
+        <em>bouquet</em><br />
+        sur mesure.
+      </h1>
+      <p class="hero__desc">
+        Compositions florales créées à la main, pour vos événements, vos proches,
+        ou simplement pour égayer votre quotidien.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Commander un bouquet</a>
+        <a href="#creations" class="btn btn--ghost">Voir les créations</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">12</span>
+          <span class="stat__label">ans d'expérience</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">+2k</span>
+          <span class="stat__label">clients satisfaits</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">fleurs de saison</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__img-wrap">
+        <div class="hero__img hero__img--main" style="background-image: url('https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=1200&q=80&auto=format&fit=crop')"></div>
+        <div class="hero__img hero__img--accent" style="background-image: url('https://images.unsplash.com/photo-1487070183336-b863922373d4?w=800&q=80&auto=format&fit=crop')"></div>
+      </div>
+      <div class="hero__badge">
+        <span>Livraison</span>
+        <strong>7j/7</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDEAU -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Bouquets sur mesure</span>
+      <span class="ticker__dot">·</span>
+      <span>Mariages & Événements</span>
+      <span class="ticker__dot">·</span>
+      <span>Livraison à domicile</span>
+      <span class="ticker__dot">·</span>
+      <span>Fleurs de saison</span>
+      <span class="ticker__dot">·</span>
+      <span>Compositions deuil</span>
+      <span class="ticker__dot">·</span>
+      <span>Abonnements fleuraux</span>
+      <span class="ticker__dot">·</span>
+      <span>Bouquets sur mesure</span>
+      <span class="ticker__dot">·</span>
+      <span>Mariages & Événements</span>
+      <span class="ticker__dot">·</span>
+      <span>Livraison à domicile</span>
+      <span class="ticker__dot">·</span>
+      <span>Fleurs de saison</span>
+      <span class="ticker__dot">·</span>
+      <span>Compositions deuil</span>
+      <span class="ticker__dot">·</span>
+      <span>Abonnements fleuraux</span>
+      <span class="ticker__dot">·</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services__header">
+      <p class="section-tag">Ce que nous faisons</p>
+      <h2 class="section-title">Des compositions<br /><em>pour chaque moment</em></h2>
+    </div>
+    <div class="services__grid">
+      <article class="service-card service-card--featured">
+        <div class="service-card__icon">🌸</div>
+        <h3>Bouquets du moment</h3>
+        <p>Sélection hebdomadaire selon les arrivages et les fleurs de saison. Toujours frais, toujours vivants.</p>
+        <span class="service-card__price">À partir de 25€</span>
+      </article>
+      <article class="service-card">
+        <div class="service-card__icon">💍</div>
+        <h3>Mariage & Cérémonie</h3>
+        <p>Consultation personnalisée, bouquet de mariée, boutonnières, décorations de salle et arche florale.</p>
+        <span class="service-card__price">Sur devis</span>
+      </article>
+      <article class="service-card">
+        <div class="service-card__icon">📦</div>
+        <h3>Abonnement mensuel</h3>
+        <p>Recevez un bouquet composé chaque mois, livré chez vous. Parfait pour les bureaux ou la maison.</p>
+        <span class="service-card__price">Dès 39€/mois</span>
+      </article>
+      <article class="service-card">
+        <div class="service-card__icon">🕊️</div>
+        <h3>Compositions deuil</h3>
+        <p>Couronnes, gerbes et compositions de condoléances préparées avec soin et délicatesse.</p>
+        <span class="service-card__price">À partir de 60€</span>
+      </article>
+      <article class="service-card">
+        <div class="service-card__icon">🎁</div>
+        <h3>Cadeaux & Coffrets</h3>
+        <p>Bouquet + carte manuscrite, coffret fleurs séchées, plantes succulentes — offrez l'original.</p>
+        <span class="service-card__price">À partir de 35€</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- CRÉATIONS / GALERIE -->
+  <section class="gallery" id="creations">
+    <div class="gallery__header">
+      <p class="section-tag">Nos créations</p>
+      <h2 class="section-title">Chaque bouquet<br /><em>est unique</em></h2>
+      <a href="#contact" class="btn btn--primary">Commander le vôtre</a>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall" style="background-image: url('https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=800&q=80&auto=format&fit=crop')">
+        <span>Bouquet romantique</span>
+      </div>
+      <div class="gallery__item" style="background-image: url('https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=800&q=80&auto=format&fit=crop')">
+        <span>Composition mariage</span>
+      </div>
+      <div class="gallery__item" style="background-image: url('https://images.unsplash.com/photo-1469259943454-aa100abba749?w=800&q=80&auto=format&fit=crop')">
+        <span>Fleurs séchées</span>
+      </div>
+      <div class="gallery__item gallery__item--wide" style="background-image: url('https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=1200&q=80&auto=format&fit=crop')">
+        <span>Décoration de table</span>
+      </div>
+      <div class="gallery__item" style="background-image: url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80&auto=format&fit=crop')">
+        <span>Bouquet du moment</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="about" id="apropos">
+    <div class="about__visual">
+      <div class="about__img" style="background-image: url('https://images.unsplash.com/photo-1487070183336-b863922373d4?w=1200&q=80&auto=format&fit=crop')"></div>
+      <div class="about__quote">
+        <blockquote>
+          "Chaque fleur a une histoire.<br />Je me contente de la raconter."
+        </blockquote>
+        <cite>— Sophie Marchand, fondatrice</cite>
+      </div>
+    </div>
+    <div class="about__content">
+      <p class="section-tag">Notre histoire</p>
+      <h2 class="section-title">Artisane fleuriste<br /><em>depuis 2012</em></h2>
+      <p>Formée à l'École Nationale Supérieure des Arts Appliqués, Sophie a ouvert Flora & Co avec une conviction simple : la fleur doit être belle et durable. Pas question de roses importées sous plastique.</p>
+      <p>Ici, tout vient de producteurs régionaux ou de culture raisonnée. Les compositions changent chaque semaine selon les arrivages — parce que la nature, ça ne se répète pas.</p>
+      <div class="about__values">
+        <div class="value">
+          <strong>Local & raisonné</strong>
+          <p>Producteurs à moins de 200km</p>
+        </div>
+        <div class="value">
+          <strong>Zéro plastique</strong>
+          <p>Emballages kraft & raphia naturel</p>
+        </div>
+        <div class="value">
+          <strong>Sur mesure</strong>
+          <p>Aucun bouquet standardisé</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TÉMOIGNAGES -->
+  <section class="reviews">
+    <p class="section-tag" style="text-align:center">Ils nous font confiance</p>
+    <h2 class="section-title" style="text-align:center">Ce que disent<br /><em>nos clients</em></h2>
+    <div class="reviews__grid">
+      <article class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Le bouquet de mariage était absolument parfait. Sophie a su traduire exactement ce que je voulais, même ce que je n'arrivais pas à exprimer."</p>
+        <footer>
+          <strong>Camille R.</strong>
+          <span>Mariage — Juin 2024</span>
+        </footer>
+      </article>
+      <article class="review-card review-card--accent">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Abonnée depuis 8 mois. Chaque mois c'est une surprise, jamais deux fois le même bouquet. Ma maison sent le printemps à l'année."</p>
+        <footer>
+          <strong>Isabelle T.</strong>
+          <span>Abonnement mensuel</span>
+        </footer>
+      </article>
+      <article class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Réactivité, qualité, emballage soigné. J'ai commandé pour l'anniversaire de ma mère à 18h, livré le lendemain matin. Merci !"</p>
+        <footer>
+          <strong>Thomas V.</strong>
+          <span>Commande express</span>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__info">
+      <p class="section-tag">Nous contacter</p>
+      <h2 class="section-title">Parlons de votre<br /><em>projet floral</em></h2>
+      <p>Mariage, événement d'entreprise, cadeau ou simple bouquet — écrivez-nous et nous vous répondons sous 24h.</p>
+      <div class="contact__details">
+        <div class="contact__item">
+          <strong>Adresse</strong>
+          <span>14 rue des Fleurs, Lyon 2e</span>
+        </div>
+        <div class="contact__item">
+          <strong>Horaires</strong>
+          <span>Lun–Sam : 9h–19h<br />Dim : 10h–13h</span>
+        </div>
+        <div class="contact__item">
+          <strong>Téléphone</strong>
+          <span>04 78 XX XX XX</span>
+        </div>
+        <div class="contact__item">
+          <strong>Instagram</strong>
+          <span>@floraetco_lyon</span>
+        </div>
+      </div>
+    </div>
+    <form class="contact__form" action="#" method="POST">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" placeholder="Marie" required />
+        </div>
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Dupont" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="marie@email.fr" required />
+      </div>
+      <div class="form-group">
+        <label for="sujet">Sujet</label>
+        <select id="sujet" name="sujet">
+          <option value="">Choisir un sujet…</option>
+          <option>Bouquet ponctuel</option>
+          <option>Mariage / Cérémonie</option>
+          <option>Abonnement mensuel</option>
+          <option>Événement d'entreprise</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet…" required></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary btn--full">Envoyer le message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo">Flora <span>&</span> Co</p>
+        <p>Fleuriste artisanal à Lyon.<br />Fleurs de saison, compositions sur mesure.</p>
+      </div>
+      <nav class="footer__nav">
+        <strong>Navigation</strong>
+        <a href="#services">Services</a>
+        <a href="#creations">Créations</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <nav class="footer__nav">
+        <strong>Services</strong>
+        <a href="#">Bouquets du moment</a>
+        <a href="#">Mariage & Cérémonie</a>
+        <a href="#">Abonnement mensuel</a>
+        <a href="#">Livraison à domicile</a>
+      </nav>
+      <div class="footer__social">
+        <strong>Suivez-nous</strong>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Flora & Co — Tous droits réservés</p>
+      <p>Mentions légales · Politique de confidentialité</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
