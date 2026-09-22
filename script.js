@@ -19,15 +19,31 @@ document.querySelectorAll('.service-card, .gallery__item, .review-card, .value')
   observer.observe(el);
 });
 
-// Form submit feedback
-document.querySelector('.contact__form')?.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const btn = e.target.querySelector('button[type="submit"]');
-  btn.textContent = 'Message envoyé ✓';
-  btn.style.background = 'var(--sage)';
-  setTimeout(() => {
-    btn.textContent = 'Envoyer le message';
-    btn.style.background = '';
-    e.target.reset();
-  }, 3000);
-});
+// Formulaire de contact : envoi vers Formspree sans rechargement de page
+const contactForm = document.querySelector('.contact__form');
+if (contactForm) {
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = contactForm.querySelector('button[type="submit"]');
+    const error = contactForm.querySelector('.form__error');
+    const success = contactForm.querySelector('.form__success');
+    const original = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Envoi en cours...';
+    error.hidden = true;
+    try {
+      const res = await fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      Array.from(contactForm.children).forEach(el => { el.hidden = (el !== success); });
+      contactForm.reset();
+    } catch (err) {
+      error.hidden = false;
+      btn.disabled = false;
+      btn.textContent = original;
+    }
+  });
+}
